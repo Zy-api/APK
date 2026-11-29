@@ -1,8 +1,8 @@
 {
-  "code": 747,
+  "code": 748,
   "name": "3.6.0",
-  "notes": "按钮松手回弹调慢变柔：偏慢刚度+轻微回弹，手感不快不慢刚刚好",
-  "desc": "按钮松手回弹调慢变柔：偏慢刚度+轻微回弹，手感不快不慢刚刚好",
+  "notes": "全部 AppCard 卡片圆角统一为 10dp（与开发者卡片一致）；发现新版本弹窗不变",
+  "desc": "全部 AppCard 卡片圆角统一为 10dp（与开发者卡片一致）；发现新版本弹窗不变",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-747/Duck-3.6.0-747.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-748/Duck-3.6.0-748.apk"
 }

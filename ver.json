@@ -1,8 +1,8 @@
 {
-  "code": 752,
+  "code": 753,
   "name": "3.6.0",
-  "notes": "发现新版本弹窗改回带滚动的版本（高度限制+内容可滚动）",
-  "desc": "发现新版本弹窗改回带滚动的版本（高度限制+内容可滚动）",
+  "notes": "发现新版本弹窗改回带滚动的版本",
+  "desc": "发现新版本弹窗改回带滚动的版本",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-752/Duck-3.6.0-752.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-753/Duck-3.6.0-753.apk"
 }

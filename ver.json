@@ -1,8 +1,8 @@
 {
-  "code": 732,
+  "code": 733,
   "name": "3.6.0",
-  "notes": "检查更新按钮加载动画加灰色圆形背景",
-  "desc": "检查更新按钮加载动画加灰色圆形背景",
+  "notes": "检查更新加载动画改为播放页同款环形进度圈（中间空，灰色轨道+白色弧）",
+  "desc": "检查更新加载动画改为播放页同款环形进度圈（中间空，灰色轨道+白色弧）",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-732/Duck-3.6.0-732.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-733/Duck-3.6.0-733.apk"
 }

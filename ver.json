@@ -1,8 +1,8 @@
 {
-  "code": 748,
+  "code": 749,
   "name": "3.6.0",
-  "notes": "全部 AppCard 卡片圆角统一为 10dp（与开发者卡片一致）；发现新版本弹窗不变",
-  "desc": "全部 AppCard 卡片圆角统一为 10dp（与开发者卡片一致）；发现新版本弹窗不变",
+  "notes": "全部卡片圆角改回5dp（含关于我们）；发现新版本弹窗横屏加高度限制与滚动，修复按钮溢出点不到",
+  "desc": "全部卡片圆角改回5dp（含关于我们）；发现新版本弹窗横屏加高度限制与滚动，修复按钮溢出点不到",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-748/Duck-3.6.0-748.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-749/Duck-3.6.0-749.apk"
 }

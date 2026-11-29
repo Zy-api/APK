@@ -1,8 +1,8 @@
 {
-  "code": 734,
+  "code": 735,
   "name": "3.6.0",
-  "notes": "检查更新加载动画统一显示 2 秒，避免一点就弹出结果",
-  "desc": "检查更新加载动画统一显示 2 秒，避免一点就弹出结果",
+  "notes": "检查更新加载圈线宽改细、间隙设为 0，白色弧贴合灰色轨道",
+  "desc": "检查更新加载圈线宽改细、间隙设为 0，白色弧贴合灰色轨道",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-734/Duck-3.6.0-734.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-735/Duck-3.6.0-735.apk"
 }

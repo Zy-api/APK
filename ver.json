@@ -1,8 +1,8 @@
 {
-  "code": 741,
+  "code": 742,
   "name": "3.6.0",
-  "notes": "检查更新与下载更新按钮加入点击缩放弹回反馈（缩小再流畅弹回，作用于整个按钮）",
-  "desc": "检查更新与下载更新按钮加入点击缩放弹回反馈（缩小再流畅弹回，作用于整个按钮）",
+  "notes": "按钮点击缩放反馈调柔和：缩小幅度降到3%，回弹更轻缓",
+  "desc": "按钮点击缩放反馈调柔和：缩小幅度降到3%，回弹更轻缓",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-741/Duck-3.6.0-741.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-742/Duck-3.6.0-742.apk"
 }

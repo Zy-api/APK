@@ -1,8 +1,8 @@
 {
-  "code": 757,
+  "code": 758,
   "name": "3.6.0",
-  "notes": "设置选择弹窗选中后不再自动关闭，可连续切换，点关闭才退出",
-  "desc": "设置选择弹窗选中后不再自动关闭，可连续切换，点关闭才退出",
+  "notes": "设置页所有选择弹窗统一为单行列表样式；点击选项不再有字体缩放反馈，选中切换改为平滑过渡动画，更丝滑",
+  "desc": "设置页所有选择弹窗统一为单行列表样式；点击选项不再有字体缩放反馈，选中切换改为平滑过渡动画，更丝滑",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-757/Duck-3.6.0-757.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-758/Duck-3.6.0-758.apk"
 }

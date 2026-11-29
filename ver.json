@@ -1,8 +1,8 @@
 {
-  "code": 756,
+  "code": 757,
   "name": "3.6.0",
-  "notes": "下载线程数与同时下载任务数弹窗统一改紧凑单行列表（圆角条+选中高亮，去掉单选圆点）",
-  "desc": "下载线程数与同时下载任务数弹窗统一改紧凑单行列表（圆角条+选中高亮，去掉单选圆点）",
+  "notes": "设置选择弹窗选中后不再自动关闭，可连续切换，点关闭才退出",
+  "desc": "设置选择弹窗选中后不再自动关闭，可连续切换，点关闭才退出",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-756/Duck-3.6.0-756.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-757/Duck-3.6.0-757.apk"
 }

@@ -1,8 +1,8 @@
 {
-  "code": 746,
+  "code": 747,
   "name": "3.6.0",
-  "notes": "按钮改为标准按压手感：按下弹簧缩小并保持、松手带回弹弹回，动画不被禁用打断",
-  "desc": "按钮改为标准按压手感：按下弹簧缩小并保持、松手带回弹弹回，动画不被禁用打断",
+  "notes": "按钮松手回弹调慢变柔：偏慢刚度+轻微回弹，手感不快不慢刚刚好",
+  "desc": "按钮松手回弹调慢变柔：偏慢刚度+轻微回弹，手感不快不慢刚刚好",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-746/Duck-3.6.0-746.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-747/Duck-3.6.0-747.apk"
 }

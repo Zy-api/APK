@@ -1,8 +1,8 @@
 {
-  "code": 743,
+  "code": 744,
   "name": "3.6.0",
-  "notes": "按钮反馈改为标准按压效果：按住缩小并保持、松手弹回",
-  "desc": "按钮反馈改为标准按压效果：按住缩小并保持、松手弹回",
+  "notes": "按钮按压反馈修正：快速点击也能看到缩放，保证最小显示时长后再弹回",
+  "desc": "按钮按压反馈修正：快速点击也能看到缩放，保证最小显示时长后再弹回",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-743/Duck-3.6.0-743.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-744/Duck-3.6.0-744.apk"
 }

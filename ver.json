@@ -1,8 +1,8 @@
 {
-  "code": 749,
+  "code": 750,
   "name": "3.6.0",
-  "notes": "全部卡片圆角改回5dp（含关于我们）；发现新版本弹窗横屏加高度限制与滚动，修复按钮溢出点不到",
-  "desc": "全部卡片圆角改回5dp（含关于我们）；发现新版本弹窗横屏加高度限制与滚动，修复按钮溢出点不到",
+  "notes": "发现新版本弹窗横屏溢出修复：横屏自动缩小弹窗、上下留白对称、内容可滚动，按钮可点到",
+  "desc": "发现新版本弹窗横屏溢出修复：横屏自动缩小弹窗、上下留白对称、内容可滚动，按钮可点到",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-749/Duck-3.6.0-749.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-750/Duck-3.6.0-750.apk"
 }

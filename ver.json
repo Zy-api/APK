@@ -1,8 +1,8 @@
 {
-  "code": 739,
+  "code": 740,
   "name": "3.6.0",
-  "notes": "检查更新页：加载圈轨道改白色、按钮尺寸圆角字号与下载更新统一、禁用态文字不变灰、进入即显示暂无新版本",
-  "desc": "检查更新页：加载圈轨道改白色、按钮尺寸圆角字号与下载更新统一、禁用态文字不变灰、进入即显示暂无新版本",
+  "notes": "检查更新与下载更新按钮加入流畅按压缩放反馈（点击缩小松手弹回）",
+  "desc": "检查更新与下载更新按钮加入流畅按压缩放反馈（点击缩小松手弹回）",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-739/Duck-3.6.0-739.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-740/Duck-3.6.0-740.apk"
 }

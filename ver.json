@@ -1,8 +1,8 @@
 {
-  "code": 754,
+  "code": 755,
   "name": "3.6.0",
-  "notes": "发现新版本弹窗改为整屏几何居中，上下留白一致",
-  "desc": "发现新版本弹窗改为整屏几何居中，上下留白一致",
+  "notes": "下载线程数删除16档；同时下载任务数弹窗改为 2×2 卡片网格样式",
+  "desc": "下载线程数删除16档；同时下载任务数弹窗改为 2×2 卡片网格样式",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-754/Duck-3.6.0-754.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-755/Duck-3.6.0-755.apk"
 }

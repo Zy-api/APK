@@ -1,8 +1,8 @@
 {
-  "code": 744,
+  "code": 745,
   "name": "3.6.0",
-  "notes": "按钮按压反馈修正：快速点击也能看到缩放，保证最小显示时长后再弹回",
-  "desc": "按钮按压反馈修正：快速点击也能看到缩放，保证最小显示时长后再弹回",
+  "notes": "修复检查更新/下载更新按钮点击缩放反馈：改点击直接触发、不被禁用打断",
+  "desc": "修复检查更新/下载更新按钮点击缩放反馈：改点击直接触发、不被禁用打断",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-744/Duck-3.6.0-744.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-745/Duck-3.6.0-745.apk"
 }

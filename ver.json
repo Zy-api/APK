@@ -1,8 +1,8 @@
 {
-  "code": 730,
+  "code": 731,
   "name": "3.6.0",
-  "notes": "版本更新页下载更新与检查更新按钮背景统一为浅灰 #E5E9F0（含禁用态），文字改为深色",
-  "desc": "版本更新页下载更新与检查更新按钮背景统一为浅灰 #E5E9F0（含禁用态），文字改为深色",
+  "notes": "版本更新页按钮改版：下载更新改黑底白字、有更新时才出现并带展开动画；检查更新按钮下移动画与白圈黑转加载动画",
+  "desc": "版本更新页按钮改版：下载更新改黑底白字、有更新时才出现并带展开动画；检查更新按钮下移动画与白圈黑转加载动画",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-730/Duck-3.6.0-730.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-731/Duck-3.6.0-731.apk"
 }

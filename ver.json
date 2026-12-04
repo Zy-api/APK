@@ -1,8 +1,8 @@
 {
-  "code": 770,
+  "code": 771,
   "name": "3.6.0",
-  "notes": "画面比例黑边根因修复：黑边宽度原依赖视频宽高比，片源像素宽高比异常时黑边算成0；横屏适应改固定16:9且播放器内部比例一致，左右黑边必定显示",
-  "desc": "画面比例黑边根因修复：黑边宽度原依赖视频宽高比，片源像素宽高比异常时黑边算成0；横屏适应改固定16:9且播放器内部比例一致，左右黑边必定显示",
+  "notes": "版本更新",
+  "desc": "版本更新",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-770/Duck-3.6.0-770.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-771/Duck-3.6.0-771.apk"
 }

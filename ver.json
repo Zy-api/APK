@@ -1,8 +1,8 @@
 {
-  "code": 772,
+  "code": 773,
   "name": "3.6.0",
-  "notes": "画面比例修复：横屏适应固定16:9，左右黑边、上下贴满无黑边",
-  "desc": "画面比例修复：横屏适应固定16:9，左右黑边、上下贴满无黑边",
+  "notes": "播放画面修复：画面比例交给播放器按真实比例等比缩放，不变形；横屏适应左右黑边、竖屏恢复上下黑边",
+  "desc": "播放画面修复：画面比例交给播放器按真实比例等比缩放，不变形；横屏适应左右黑边、竖屏恢复上下黑边",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-772/Duck-3.6.0-772.apk"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-773/Duck-3.6.0-773.apk"
 }

@@ -1,9 +1,9 @@
 {
-  "code": 782,
+  "code": 783,
   "name": "3.6.0",
-  "notes": "密码强度条弱档红色微调为 #E14B55。其他无变化。",
-  "desc": "密码强度条弱档红色微调为 #E14B55。其他无变化。",
+  "notes": "登录/注册错误提示改为零占位浮层，出错时输入框不再下移。",
+  "desc": "登录/注册错误提示改为零占位浮层，出错时输入框不再下移。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-782/Duck-3.6.0-782.apk",
-  "sha256": "106f32019b130c9408116f230b74aecb7867b588fdcd272f491d406b913aef48"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-783/Duck-3.6.0-783.apk",
+  "sha256": "5e95993fbf22d26c93d3ca6e03a8851c408034c3e36cea72d746c152f758da81"
 }

@@ -1,8 +1,9 @@
 {
-  "code": 775,
+  "code": 776,
   "name": "3.6.0",
-  "notes": "移除 BT/磁力下载功能及 libtorrent4j 内核，安装包从 43MB 减小到 28MB；换签名前的旧版本（773及更早）需卸载重装",
-  "desc": "移除 BT/磁力下载功能及 libtorrent4j 内核，安装包从 43MB 减小到 28MB；换签名前的旧版本（773及更早）需卸载重装",
-  "force": true,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-775/Duck-3.6.0-775.apk"
+  "notes": "安全加固：移除BT残留代码；服务端令牌签名密钥独立拆分；登录限频；云备份不再带走登录态；更新包增加SHA-256校验；删除本地调试会员开关。功能无变化。",
+  "desc": "安全加固：移除BT残留代码；服务端令牌签名密钥独立拆分；登录限频；云备份不再带走登录态；更新包增加SHA-256校验；删除本地调试会员开关。功能无变化。",
+  "force": false,
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-776/Duck-3.6.0-776.apk",
+  "sha256": "47a8ab256a6d8d3aa1cc0e0ba466614e7b4a458073ebf2425f5e20ba25a5f6ac"
 }

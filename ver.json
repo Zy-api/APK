@@ -1,9 +1,9 @@
 {
-  "code": 788,
+  "code": 789,
   "name": "3.6.0",
-  "notes": "密码框出红字时隐藏强度条（带动画）；红字上下留白加大到 4dp；密码未输提示「请输入密码」、此时重复密码框不提示；强度条胶囊底色改白色。",
-  "desc": "密码框出红字时隐藏强度条（带动画）；红字上下留白加大到 4dp；密码未输提示「请输入密码」、此时重复密码框不提示；强度条胶囊底色改白色。",
+  "notes": "密码强度文字下方间距收窄到 6dp，与上方一致（带动画）。",
+  "desc": "密码强度文字下方间距收窄到 6dp，与上方一致（带动画）。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-788/Duck-3.6.0-788.apk",
-  "sha256": "c08249987967dd21a8732520adc9dfcf0ac12614111c107a6b361fe2a30ffd91"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-789/Duck-3.6.0-789.apk",
+  "sha256": "eb0cbd5ea312827c31d11b3296e4c12a1cb35ffc286d748172b527d7a3994b55"
 }

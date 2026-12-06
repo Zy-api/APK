@@ -1,9 +1,9 @@
 {
-  "code": 779,
+  "code": 780,
   "name": "3.6.0",
-  "notes": "密码强度条修正：5dp 粗细、红/橙/绿三档配色、弹性展开动画，对齐参考代码。其他功能无变化。",
-  "desc": "密码强度条修正：5dp 粗细、红/橙/绿三档配色、弹性展开动画，对齐参考代码。其他功能无变化。",
+  "notes": "密码强度条弱档红色调浅为 #FF7D8C。其他无变化。",
+  "desc": "密码强度条弱档红色调浅为 #FF7D8C。其他无变化。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-779/Duck-3.6.0-779.apk",
-  "sha256": "252cc1860e6ccf97299274030398b6f699ea4804e18b0b51fa07f0c69dcb0a88"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-780/Duck-3.6.0-780.apk",
+  "sha256": "d5533eb3a669a39e87f8516a4a2c5c659628b946540c5f1f58edbcb6e503ac6b"
 }

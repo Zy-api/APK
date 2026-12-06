@@ -1,9 +1,9 @@
 {
-  "code": 781,
+  "code": 782,
   "name": "3.6.0",
-  "notes": "密码强度条弱档红色微调为 #EC5C70。其他无变化。",
-  "desc": "密码强度条弱档红色微调为 #EC5C70。其他无变化。",
+  "notes": "密码强度条弱档红色微调为 #E14B55。其他无变化。",
+  "desc": "密码强度条弱档红色微调为 #E14B55。其他无变化。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-781/Duck-3.6.0-781.apk",
-  "sha256": "61cd7e554ecf6bdd3e5e54104f6efcd99691c6db5fe44c5539f5bbd2dee2c591"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-782/Duck-3.6.0-782.apk",
+  "sha256": "106f32019b130c9408116f230b74aecb7867b588fdcd272f491d406b913aef48"
 }

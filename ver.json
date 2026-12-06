@@ -1,9 +1,9 @@
 {
-  "code": 802,
+  "code": 803,
   "name": "3.6.0",
-  "notes": "积分同步改为事件驱动：登录进入同步一次、「我的」页下拉刷新同步一次，移除后台30秒轮询，修复CF KV每日额度告警。",
-  "desc": "同步节流；机型格式修正；收藏云同步。",
+  "notes": "播放器手势改版：单击显示/隐藏锁与控制层、双击暂停/继续；锁定状态也能调音量亮度；比例弹窗位置与倍速弹窗对齐；「适应」全屏两侧必留黑边，「填充」改为加比例功能前的默认比例。",
+  "desc": "播放器手势与画面比例优化；同步节流。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-802/Duck-3.6.0-802.apk",
-  "sha256": "bef6dbea2cb66c1851fc4393785df4d465d45e5b8aee8fd20765203dbac5add0"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-803/Duck-3.6.0-803.apk",
+  "sha256": "e7b4158ad0582d9c0b995bc39ddd9f0348807321fef8ad887697459dc392c375"
 }

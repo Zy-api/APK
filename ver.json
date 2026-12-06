@@ -1,9 +1,9 @@
 {
-  "code": 798,
+  "code": 799,
   "name": "3.6.0",
-  "notes": "签到数据修正（连续 7 天/今日已签/成长值 35%）；收藏接入云同步：星标增删即时推送，拉取并集合并，两台设备收藏互相补齐。",
-  "desc": "签到状态修正；收藏云同步。",
+  "notes": "机型显示修复：登录设备页/扫码确认页优先显示厂商官方市场名（OPPO Find X8 Ultra 不再显示成 Pkj110），读不到时用代号对照表兜底；承接 v798 的签到数据修正与收藏云同步。",
+  "desc": "机型显示官方市场名；签到状态修正；收藏云同步。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-798/Duck-3.6.0-798.apk",
-  "sha256": "5570da8e662f1de6163b2b0303bff75774c80b446beba7b01f5b1c963e9708f5"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-799/Duck-3.6.0-799.apk",
+  "sha256": "b10a7335302682f8b975775622ed86645192f3f02a57293e7f66250c6dcadaea"
 }

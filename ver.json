@@ -1,9 +1,9 @@
 {
-  "code": 777,
+  "code": 778,
   "name": "3.6.0",
-  "notes": "修复：设置页退出登录点击无反应。其余功能无变化。",
-  "desc": "修复：设置页退出登录点击无反应。其余功能无变化。",
+  "notes": "密码强度条视觉调整：颜色、粗细、展开动画对齐参考代码。其他功能无变化。",
+  "desc": "密码强度条视觉调整：颜色、粗细、展开动画对齐参考代码。其他功能无变化。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-777/Duck-3.6.0-777.apk",
-  "sha256": "8682b01af35b77d7a90a299564c08ed59f61e4131837f841a9337dfaacc5c345"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-778/Duck-3.6.0-778.apk",
+  "sha256": "eec59746a5d46adfcd675f12a2b1730c11cde50914b840344d3a451fc980d73f"
 }

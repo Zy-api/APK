@@ -1,9 +1,9 @@
 {
-  "code": 776,
+  "code": 777,
   "name": "3.6.0",
-  "notes": "安全加固：移除BT残留代码；服务端令牌签名密钥独立拆分；登录限频；云备份不再带走登录态；更新包增加SHA-256校验；删除本地调试会员开关。功能无变化。",
-  "desc": "安全加固：移除BT残留代码；服务端令牌签名密钥独立拆分；登录限频；云备份不再带走登录态；更新包增加SHA-256校验；删除本地调试会员开关。功能无变化。",
+  "notes": "修复：设置页退出登录点击无反应。其余功能无变化。",
+  "desc": "修复：设置页退出登录点击无反应。其余功能无变化。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-776/Duck-3.6.0-776.apk",
-  "sha256": "47a8ab256a6d8d3aa1cc0e0ba466614e7b4a458073ebf2425f5e20ba25a5f6ac"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-777/Duck-3.6.0-777.apk",
+  "sha256": "8682b01af35b77d7a90a299564c08ed59f61e4131837f841a9337dfaacc5c345"
 }

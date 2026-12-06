@@ -1,9 +1,9 @@
 {
-  "code": 803,
+  "code": 804,
   "name": "3.6.0",
-  "notes": "播放器手势改版：单击显示/隐藏锁与控制层、双击暂停/继续；锁定状态也能调音量亮度；比例弹窗位置与倍速弹窗对齐；「适应」全屏两侧必留黑边，「填充」改为加比例功能前的默认比例。",
-  "desc": "播放器手势与画面比例优化；同步节流。",
+  "notes": "修复比例「默认」仍铺满的问题：默认改为标准 FIT 信箱式缩放，画面不拉伸不裁切，黑边自然留出；「适应」保持全屏两侧必有黑边。",
+  "desc": "播放器比例修复；手势改版；锁定可调音量亮度。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-803/Duck-3.6.0-803.apk",
-  "sha256": "e7b4158ad0582d9c0b995bc39ddd9f0348807321fef8ad887697459dc392c375"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-804/Duck-3.6.0-804.apk",
+  "sha256": "ebdd79e761958f2d5857caa499fd37b787b184ef37a9dad4d9f8eb76841fd231"
 }

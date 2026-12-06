@@ -1,9 +1,9 @@
 {
-  "code": 801,
+  "code": 802,
   "name": "3.6.0",
-  "notes": "机型大小写全面修正：Pro/Ultra/Max/Find 等词首字母一律大写；代号对照表改为词式规范（Ace 5 Pro/Find X8 Ultra/12S Pro/9RT/13T）；品牌全大写+空格+型号首字母大写。",
-  "desc": "机型词式大写格式；签到状态修正；收藏云同步。",
+  "notes": "积分同步改为事件驱动：登录进入同步一次、「我的」页下拉刷新同步一次，移除后台30秒轮询，修复CF KV每日额度告警。",
+  "desc": "同步节流；机型格式修正；收藏云同步。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-801/Duck-3.6.0-801.apk",
-  "sha256": "4e39d84b083691269995084b469c6b897056bfd78b06754691621abf18872dc7"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-802/Duck-3.6.0-802.apk",
+  "sha256": "bef6dbea2cb66c1851fc4393785df4d465d45e5b8aee8fd20765203dbac5add0"
 }

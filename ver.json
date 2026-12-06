@@ -1,9 +1,9 @@
 {
-  "code": 800,
+  "code": 801,
   "name": "3.6.0",
-  "notes": "机型显示统一格式：品牌英文全大写（OPPO/XIAOMI/IQOO/HUAWEI/REDMI/ONEPLUS/LEGION）+ 空格 + 型号逐词首字母大写；中文品牌转英文；官方市场名实时读取不再显示内部代号。",
-  "desc": "机型显示统一大写格式；签到状态修正；收藏云同步。",
+  "notes": "机型大小写全面修正：Pro/Ultra/Max/Find 等词首字母一律大写；代号对照表改为词式规范（Ace 5 Pro/Find X8 Ultra/12S Pro/9RT/13T）；品牌全大写+空格+型号首字母大写。",
+  "desc": "机型词式大写格式；签到状态修正；收藏云同步。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-800/Duck-3.6.0-800.apk",
-  "sha256": "5a03f583b16e4445a8ed2b787363d60548f65ed581381a55fa3d0eb705b250ab"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-801/Duck-3.6.0-801.apk",
+  "sha256": "4e39d84b083691269995084b469c6b897056bfd78b06754691621abf18872dc7"
 }

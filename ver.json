@@ -1,9 +1,9 @@
 {
-  "code": 789,
+  "code": 790,
   "name": "3.6.0",
-  "notes": "密码强度文字下方间距收窄到 6dp，与上方一致（带动画）。",
-  "desc": "密码强度文字下方间距收窄到 6dp，与上方一致（带动画）。",
+  "notes": "红字上下留白再加一点；修复强度条隐藏时滑动停顿（布局动画统一 240ms 同步）；登录页新增「忘记密码？」入口与找回密码页（邮箱验证码重置密码）；输入框选区水滴手柄改黑色。",
+  "desc": "红字上下留白再加一点；修复强度条隐藏时滑动停顿（布局动画统一 240ms 同步）；登录页新增「忘记密码？」入口与找回密码页（邮箱验证码重置密码）；输入框选区水滴手柄改黑色。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-789/Duck-3.6.0-789.apk",
-  "sha256": "eb0cbd5ea312827c31d11b3296e4c12a1cb35ffc286d748172b527d7a3994b55"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-790/Duck-3.6.0-790.apk",
+  "sha256": "ba3a55f3906cf3b80a51286a2a81b153c88dce7cab458b5afde4e717b6328f57"
 }

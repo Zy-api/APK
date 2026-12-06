@@ -1,9 +1,9 @@
 {
-  "code": 783,
+  "code": 784,
   "name": "3.6.0",
-  "notes": "登录/注册错误提示改为零占位浮层，出错时输入框不再下移。",
-  "desc": "登录/注册错误提示改为零占位浮层，出错时输入框不再下移。",
+  "notes": "登录/注册：输入框为空时按钮置灰不可点；错误提示缩小并居中于留白（上下间距相等、不压输入框），增加进出场动画。",
+  "desc": "登录/注册：输入框为空时按钮置灰不可点；错误提示缩小并居中于留白（上下间距相等、不压输入框），增加进出场动画。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-783/Duck-3.6.0-783.apk",
-  "sha256": "5e95993fbf22d26c93d3ca6e03a8851c408034c3e36cea72d746c152f758da81"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-784/Duck-3.6.0-784.apk",
+  "sha256": "c24e63f99d3f0b9869f0a3c610d4f9ba07d2e5fc5fa4f8cb0d1b89cdbf274f1a"
 }

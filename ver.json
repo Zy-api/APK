@@ -1,9 +1,9 @@
 {
-  "code": 796,
+  "code": 797,
   "name": "3.6.0",
-  "notes": "修复积分/成长值不同步根因（备端 /sync 故障导致读失败→本地旧值覆盖云端）：读接口语义校验+跨后端重试；服务端防旧数据覆盖守卫；更新下载提速：加速镜像优先+慢速源自动换源。",
-  "desc": "积分/成长值同步修复；更新下载提速。",
+  "notes": "移除 Deno 备端（积分被清 0 的根因），只保留 Cloudflare 主端；云端已恢复 2600 积分，装上后回前台秒拉生效；连续签到天数/签到状态已在同步字段内；保留同步防覆盖守卫与下载镜像优先。",
+  "desc": "移除 Deno 备端；积分恢复 2600；签到状态同步。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-796/Duck-3.6.0-796.apk",
-  "sha256": "6055c7b0128bee507090420423058f93b133269a1a66bd4a63fe8ad2a1797bba"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-797/Duck-3.6.0-797.apk",
+  "sha256": "fe64e7ecedb7efd1c4fec0797e11533c032e8e5cc97952e14c2e93569381b696"
 }

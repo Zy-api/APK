@@ -1,9 +1,9 @@
 {
-  "code": 813,
+  "code": 814,
   "name": "3.6.0",
-  "notes": "选集弹窗(竖屏抽屉/横屏弹窗)标题右边恢复共XX集 + 朝右返回按钮(照抄三号动漫〉图标，点击收起弹窗)。",
-  "desc": "弹窗标题右边恢复共XX集与朝右返回按钮。",
+  "notes": "播放详情页「选集」标题右边放共XX集 + 朝右图标按钮(照抄三号动漫〉图标，点击展开全部选集)；删除弹窗标题右边上一版误加的共XX集与箭头。",
+  "desc": "共XX集与朝右按钮移到播放详情页选集标题右边。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-813/Duck-3.6.0-813.apk",
-  "sha256": "65b42cde0288687db2214d5f44cf5e0e77738b976a5a0f4427dfeab612e9f206"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-814/Duck-3.6.0-814.apk",
+  "sha256": "e0896956c3b2e98999aed0f31497f0d1d44d281473e4e2cdd436c2d60790147a"
 }

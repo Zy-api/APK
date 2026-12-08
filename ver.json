@@ -1,9 +1,9 @@
 {
-  "code": 805,
+  "code": 806,
   "name": "3.6.0",
-  "notes": "「我的」页会员卡改为三号动漫同款深棕金渐变卡：右上角大号流光 V几 金字 + 金色 VIP 徽章 + 高光扫过动画 + 金色成长进度条；不显示到期时间。",
-  "desc": "会员卡视觉改版（金色流光）；播放器比例/手势优化；同步节流。",
+  "notes": "全局字体换三号动漫字体（通用设置/观看设置等分组标题保留原字体）；会员大卡片取消扫光动画、仅V等级与VIP保留流光；播放页集数按钮改长方形14sp蓝字+蓝色选中；选集弹窗改横4竖12、蓝色选中。",
+  "desc": "字体统一；播放器集数样式照抄三号动漫。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-805/Duck-3.6.0-805.apk",
-  "sha256": "bab5a67ced11749e8aa815650363dada2a9ab09785f9489d26f549d0bd70c997"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-806/Duck-3.6.0-806.apk",
+  "sha256": "64e3a3b3c5f3ec511a1244017f2a72d60257d83b0990901885bc43b3266c31a5"
 }

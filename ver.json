@@ -1,9 +1,9 @@
 {
-  "code": 808,
+  "code": 809,
   "name": "3.6.0",
-  "notes": "V0/VIP徽章改用三号动漫原版hijack字体（直接fontFamily参数确保生效）；全App字体回原样、仅纯数字用三号动漫数字字体roboto_medium_numbers；选集按钮全部改长方形（去掉aspectRatio正方形）；选集弹窗补上「选集范围」分段栏（每20集一段、横4竖12、蓝色选中、点击滚动定位）。",
-  "desc": "字体精细化；选集按钮与选集范围照抄三号动漫。",
+  "notes": "选集按钮全部改成三号动漫同款长方形（宽明显大于高）：抽屉选集改4列44dp高、播放页横排改68x40dp、选集弹窗4列44dp；选集范围每48集一段(1-48/49-96/97-144)蓝色选中、下方选择集数横4竖12。修复此前按钮近正方形问题。",
+  "desc": "选集按钮长方形；选集范围分段。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-808/Duck-3.6.0-808.apk",
-  "sha256": "31d2661d6f88d7aea4b51c66c915a8ae8cc104146f6144bbe187466196fbb526"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-809/Duck-3.6.0-809.apk",
+  "sha256": "06b90841ef94135c8baf2c8bdd12fb5fdfedb3bbba23391b5b5dbb0cd6deec06"
 }

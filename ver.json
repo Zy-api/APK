@@ -1,9 +1,9 @@
 {
-  "code": 806,
+  "code": 807,
   "name": "3.6.0",
-  "notes": "全局字体换三号动漫字体（通用设置/观看设置等分组标题保留原字体）；会员大卡片取消扫光动画、仅V等级与VIP保留流光；播放页集数按钮改长方形14sp蓝字+蓝色选中；选集弹窗改横4竖12、蓝色选中。",
-  "desc": "字体统一；播放器集数样式照抄三号动漫。",
+  "notes": "修正字体：V等级/VIP徽章用三号动漫原版 @font/hijack（40dp/19dp、非斜体、letterSpacing 0.02），全App正文恢复系统字体（与三号动漫真实行为一致），撤销上一版把三号动漫字体套到全局的乱用；会员大卡片取消扫光动画、仅V/VIP保留流光；播放页集数按钮照抄三号动漫长方形14sp蓝字+蓝色选中；选集弹窗横4竖12蓝色选中。",
+  "desc": "字体修正；播放器集数样式照抄三号动漫。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-806/Duck-3.6.0-806.apk",
-  "sha256": "64e3a3b3c5f3ec511a1244017f2a72d60257d83b0990901885bc43b3266c31a5"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-807/Duck-3.6.0-807.apk",
+  "sha256": "d2ced80c41215e593f6603830b0524e84eb2d63a8d634e5ca778a01471507520"
 }

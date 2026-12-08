@@ -1,9 +1,9 @@
 {
-  "code": 804,
+  "code": 805,
   "name": "3.6.0",
-  "notes": "修复比例「默认」仍铺满的问题：默认改为标准 FIT 信箱式缩放，画面不拉伸不裁切，黑边自然留出；「适应」保持全屏两侧必有黑边。",
-  "desc": "播放器比例修复；手势改版；锁定可调音量亮度。",
+  "notes": "「我的」页会员卡改为三号动漫同款深棕金渐变卡：右上角大号流光 V几 金字 + 金色 VIP 徽章 + 高光扫过动画 + 金色成长进度条；不显示到期时间。",
+  "desc": "会员卡视觉改版（金色流光）；播放器比例/手势优化；同步节流。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-804/Duck-3.6.0-804.apk",
-  "sha256": "ebdd79e761958f2d5857caa499fd37b787b184ef37a9dad4d9f8eb76841fd231"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-805/Duck-3.6.0-805.apk",
+  "sha256": "bab5a67ced11749e8aa815650363dada2a9ab09785f9489d26f549d0bd70c997"
 }

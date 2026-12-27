@@ -1,9 +1,9 @@
 {
-  "code": 891,
+  "code": 892,
   "name": "3.6.0",
-  "notes": "修复 ZEY4K 播放超时：按官方 1.0.14 动态规则更新 Shizi/4K1 主备域名，放宽直连超时并自动轮试；横屏角标改为播放器实测真实数字分辨率（4K/1080P/720P），官方源分辨率角标修复，讨论区输入框圆角 5dp。",
-  "desc": "修复 ZEY4K 直连超时与真实分辨率角标。",
+  "notes": "App 更新源切到新的 WorkBuddy 静态托管链接（国内直连）；修复 ZEY4K 播放超时：按官方 1.0.14 动态规则更新 Shizi/4K1 主备域名并放宽超时；横屏角标为实测真实数字分辨率。",
+  "desc": "WorkBuddy 更新通道切换与 ZEY4K 播放超时修复。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-891/Duck-3.6.0-891.apk",
-  "sha256": "614bcd709a2303cbbe3a8da686cdc9441fb6604813dd898f3a155202e390d27c"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-892/Duck-3.6.0-892.apk",
+  "sha256": "af8ea33b20ad6ce0ea653a902634f00eca430f7d7215041d585118bd74231ae7"
 }

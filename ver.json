@@ -1,9 +1,9 @@
 {
-  "code": 815,
+  "code": 891,
   "name": "3.6.0",
-  "notes": "删除操作行换源按钮；播放源改到选集标题上方内嵌横排(照抄三号动漫长方形按钮，每源下方显示该源集数，名称不变)；ZEY4K伪装版本升级1.0.9(10)→1.0.12(13)。",
-  "desc": "换源按钮删除、播放源内嵌横排显示集数、ZEY4K伪装版本升级。",
+  "notes": "修复 ZEY4K 播放超时：按官方 1.0.14 动态规则更新 Shizi/4K1 主备域名，放宽直连超时并自动轮试；横屏角标改为播放器实测真实数字分辨率（4K/1080P/720P），官方源分辨率角标修复，讨论区输入框圆角 5dp。",
+  "desc": "修复 ZEY4K 直连超时与真实分辨率角标。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-815/Duck-3.6.0-815.apk",
-  "sha256": "fc0e708e5d91951292a785f8e8e2dfccfbe6f66f31c0c5377f5869a915f50134"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-891/Duck-3.6.0-891.apk",
+  "sha256": "614bcd709a2303cbbe3a8da686cdc9441fb6604813dd898f3a155202e390d27c"
 }

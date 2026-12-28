@@ -1,9 +1,9 @@
 {
-  "code": 897,
+  "code": 898,
   "name": "3.6.0",
-  "notes": "引导页插图重做为纯黑白雕塑感几何构成：去掉全部蓝色渐变、阴影、星芒与箭头，与黑白极简界面同源；1440px 超高清。",
-  "desc": "引导页黑白极简几何插画。",
+  "notes": "引导页图标按要求定制：追番提醒为铃铛+右上角通知角标，登录同步为云朵，画质页为画框+星芒；统一线性风格、720px 高清。",
+  "desc": "引导页图标按指定样式定制。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-897/Duck-3.6.0-897.apk",
-  "sha256": "3bd9c52ad9a79dbbc2e3089446aa9f89341b16aef6d19ea93c7266e25184c8d7"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-898/Duck-3.6.0-898.apk",
+  "sha256": "2a14f751a94c3233b1f40f9062b7399db5f51d8c7a701579dc1ae28e664fefaf"
 }

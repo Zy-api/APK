@@ -1,9 +1,9 @@
 {
-  "code": 894,
+  "code": 895,
   "name": "3.6.0",
-  "notes": "引导页三枚图标重做为统一蓝色渐变圆角徽章 + 定制白色矢量图形（画质增强 / 追番缓存 / 云端同步）。",
-  "desc": "引导页图标统一 redesign。",
+  "notes": "引导页第 2~4 页改为品牌蓝白立体悬浮卡片插画（4K 画质 / 追番缓存 / 云端同步），与欢迎页蓝色 3D 品牌图标同一套视觉语言。",
+  "desc": "引导页插画整体重做，统一品牌视觉。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-894/Duck-3.6.0-894.apk",
-  "sha256": "214518c7e90dbd83b4e2841e1ffa8d4ba355aba6acbd187f55e9a3957899747a"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-895/Duck-3.6.0-895.apk",
+  "sha256": "5cea7becc2b28c682045c12ee27009309f30fe29368748f5f2ac1b62c8af1b01"
 }

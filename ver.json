@@ -1,9 +1,9 @@
 {
-  "code": 900,
+  "code": 901,
   "name": "3.6.0",
-  "notes": "引导页图标按参考图提取轮廓并严格左右对称描摹为矢量：端正蓝色铃铛+右上浅蓝角标+铃舌、三凸起对称云朵，720px 高清。",
-  "desc": "引导页图标参考描摹对称版。",
+  "notes": "补回误兑换的 500 积分（云端与本地同步对齐），积分兑换新增二次确认弹窗防误触。",
+  "desc": "积分补偿与兑换确认版。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-900/Duck-3.6.0-900.apk",
-  "sha256": "f2c8b1127ee24611bbe08cab40d70aa41bcd34dc183544142321e22fae0dbd85"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-901/Duck-3.6.0-901.apk",
+  "sha256": "1ff5142a150bc1e5e77c9e9a2a63ff1745fb02f6aedc11ac8c6e1cf5caa5538c"
 }

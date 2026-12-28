@@ -1,9 +1,9 @@
 {
-  "code": 901,
+  "code": 902,
   "name": "3.6.0",
-  "notes": "补回误兑换的 500 积分（云端与本地同步对齐），积分兑换新增二次确认弹窗防误触。",
-  "desc": "积分补偿与兑换确认版。",
+  "notes": "删除首次启动引导页；统一确认弹窗为退出登录同款简洁样式；取消收藏/兑换会员等弹窗文案按要求精简；问题反馈说明去掉末尾句号。",
+  "desc": "删除引导页与统一弹窗版。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-901/Duck-3.6.0-901.apk",
-  "sha256": "1ff5142a150bc1e5e77c9e9a2a63ff1745fb02f6aedc11ac8c6e1cf5caa5538c"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-902/Duck-3.6.0-902.apk",
+  "sha256": "b0f2700853f0e3aacc66ca983aab9f821fd92538538351e74edfb2715339ea87"
 }

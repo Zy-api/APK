@@ -1,9 +1,9 @@
 {
-  "code": 898,
+  "code": 899,
   "name": "3.6.0",
-  "notes": "引导页图标按要求定制：追番提醒为铃铛+右上角通知角标，登录同步为云朵，画质页为画框+星芒；统一线性风格、720px 高清。",
-  "desc": "引导页图标按指定样式定制。",
+  "notes": "引导页图标定稿：通知铃铛按参考样式矢量重绘（实心蓝铃身+右上浅蓝角标+底部铃舌），云朵改为三个凸起，三枚统一实心蓝风格、720px 高清。",
+  "desc": "引导页图标按通知参考样式与三凸起云朵定稿。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-898/Duck-3.6.0-898.apk",
-  "sha256": "2a14f751a94c3233b1f40f9062b7399db5f51d8c7a701579dc1ae28e664fefaf"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-899/Duck-3.6.0-899.apk",
+  "sha256": "ac183fd4321a96aa26e14d740ac1cf2cd50b476fc3f7e15a5b4aa6dbdc2d224f"
 }

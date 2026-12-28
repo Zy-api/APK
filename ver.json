@@ -1,9 +1,9 @@
 {
-  "code": 902,
+  "code": 903,
   "name": "3.6.0",
-  "notes": "删除首次启动引导页；统一确认弹窗为退出登录同款简洁样式；取消收藏/兑换会员等弹窗文案按要求精简；问题反馈说明去掉末尾句号。",
-  "desc": "删除引导页与统一弹窗版。",
+  "notes": "热搜榜封面去掉「更新至N集」角标；删除/清空搜索记录弹窗标题改为「删除记录」「清空记录」，内容样式对齐退出登录弹窗。",
+  "desc": "热搜封面与搜索记录弹窗调整版。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-902/Duck-3.6.0-902.apk",
-  "sha256": "b0f2700853f0e3aacc66ca983aab9f821fd92538538351e74edfb2715339ea87"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-903/Duck-3.6.0-903.apk",
+  "sha256": "ed2153ab72f656db119a84f14d52698c2b92d41702c6a98047cd2860ac9529c5"
 }

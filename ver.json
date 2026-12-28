@@ -1,9 +1,9 @@
 {
-  "code": 896,
+  "code": 897,
   "name": "3.6.0",
-  "notes": "引导页插画升级为 1440px 超高清；「登录同步你的一切」去掉云朵与箭头，改为手机+平板内容一致的干净构图。",
-  "desc": "引导页插画去箭头 + 高清化。",
+  "notes": "引导页插图重做为纯黑白雕塑感几何构成：去掉全部蓝色渐变、阴影、星芒与箭头，与黑白极简界面同源；1440px 超高清。",
+  "desc": "引导页黑白极简几何插画。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-896/Duck-3.6.0-896.apk",
-  "sha256": "ec03fea18889be30cd684b5f664d2d7121926b0ffe954e6dc7079fe42a664d27"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-897/Duck-3.6.0-897.apk",
+  "sha256": "3bd9c52ad9a79dbbc2e3089446aa9f89341b16aef6d19ea93c7266e25184c8d7"
 }

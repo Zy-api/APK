@@ -1,9 +1,9 @@
 {
-  "code": 895,
+  "code": 896,
   "name": "3.6.0",
-  "notes": "引导页第 2~4 页改为品牌蓝白立体悬浮卡片插画（4K 画质 / 追番缓存 / 云端同步），与欢迎页蓝色 3D 品牌图标同一套视觉语言。",
-  "desc": "引导页插画整体重做，统一品牌视觉。",
+  "notes": "引导页插画升级为 1440px 超高清；「登录同步你的一切」去掉云朵与箭头，改为手机+平板内容一致的干净构图。",
+  "desc": "引导页插画去箭头 + 高清化。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-895/Duck-3.6.0-895.apk",
-  "sha256": "5cea7becc2b28c682045c12ee27009309f30fe29368748f5f2ac1b62c8af1b01"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-896/Duck-3.6.0-896.apk",
+  "sha256": "ec03fea18889be30cd684b5f664d2d7121926b0ffe954e6dc7079fe42a664d27"
 }

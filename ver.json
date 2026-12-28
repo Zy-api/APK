@@ -1,9 +1,9 @@
 {
-  "code": 893,
+  "code": 894,
   "name": "3.6.0",
-  "notes": "新版本推送测试：WorkBuddy 通道验证（更新源指向新托管链接）。含 ZEY4K 播放超时修复与横屏真实分辨率角标。",
-  "desc": "WorkBuddy 更新通道新版本推送测试。",
+  "notes": "引导页三枚图标重做为统一蓝色渐变圆角徽章 + 定制白色矢量图形（画质增强 / 追番缓存 / 云端同步）。",
+  "desc": "引导页图标统一 redesign。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-893/Duck-3.6.0-893.apk",
-  "sha256": "7514f00e71691bbf39d8aa66c22255a9650de3b925b4a59d72d36f25a0dd4362"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-894/Duck-3.6.0-894.apk",
+  "sha256": "214518c7e90dbd83b4e2841e1ffa8d4ba355aba6acbd187f55e9a3957899747a"
 }

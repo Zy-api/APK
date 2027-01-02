@@ -1,9 +1,9 @@
 {
-  "code": 967,
+  "code": 968,
   "name": "3.6.0",
   "notes": "扫码登录与双端设备列表互通；显示电脑端设备并支持当前设备置顶；电脑图标横条与屏幕等宽对齐；优化消息同步与设备展示体验。",
-  "desc": "设备列表互通、电脑设备显示与置顶、图标对齐。",
+  "desc": "设备列表互通、电脑设备显示与置顶、图标对齐；修复更新推送版本识别。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-967/Duck-3.6.0-967.apk",
-  "sha256": "0dd00cec5390a412fba4603fb91d943563e5852866534ac210c5361a531e694d"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-968/Duck-3.6.0-968.apk",
+  "sha256": "bbeeb73cae1e51e4a774dce5453779dfa748f63c3a0dacc8a5b6efebfcf9c126"
 }

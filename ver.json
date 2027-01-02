@@ -1,9 +1,9 @@
 {
-  "code": 904,
+  "code": 967,
   "name": "3.6.0",
-  "notes": "所有确认弹窗统一复用退出登录弹窗组件：标题字号、内容字号字体颜色、左右并排描边按钮全部一致；删除/清空记录、取消收藏、取消追番、清理失效记录、积分兑换均同步对齐。",
-  "desc": "弹窗样式完全对齐退出登录版。",
+  "notes": "扫码登录与双端设备列表互通；显示电脑端设备并支持当前设备置顶；电脑图标横条与屏幕等宽对齐；优化消息同步与设备展示体验。",
+  "desc": "设备列表互通、电脑设备显示与置顶、图标对齐。",
   "force": false,
-  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-904/Duck-3.6.0-904.apk",
-  "sha256": "8f4cf8ee64ea5f59657b72f82ed52324e9e17eda53e40a38f2f3f4226cf3c075"
+  "url": "https://github.com/Zy-api/APK/releases/download/v3.6.0-967/Duck-3.6.0-967.apk",
+  "sha256": "0dd00cec5390a412fba4603fb91d943563e5852866534ac210c5361a531e694d"
 }
